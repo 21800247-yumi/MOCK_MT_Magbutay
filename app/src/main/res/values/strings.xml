@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">My Application</string>
-    <string name="textview">TextView</string>
+    <string name="textview">0</string>
     <string name="_3">3</string>
     <string name="add">+</string>
     <string name="_4">4</string>
@@ -12,8 +12,10 @@
     <string name="mul">*</string>
     <string name="_7">7</string>
     <string name="_0">0</string>
-    <string name="min">-</string>
+    <string name="sub">-</string>
     <string name="_6">6</string>
     <string name="div">/</string>
     <string name="eq">=</string>
+    <string name="cls">C</string>
+    <string name="error">Error</string>
 </resources>

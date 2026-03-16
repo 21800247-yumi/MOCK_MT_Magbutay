@@ -23,7 +23,7 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <Button
-        android:id="@+id/thr"
+        android:id="@+id/three"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="100dp"
@@ -33,7 +33,7 @@
         app:layout_constraintTop_toBottomOf="@+id/six" />
 
     <Button
-        android:id="@+id/plu"
+        android:id="@+id/add"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="100dp"
@@ -41,27 +41,27 @@
         android:layout_marginEnd="12dp"
         android:text="@string/add"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="@+id/equ"
-        app:layout_constraintTop_toBottomOf="@+id/min" />
+        app:layout_constraintStart_toStartOf="@+id/equal"
+        app:layout_constraintTop_toBottomOf="@+id/sub" />
 
     <Button
-        android:id="@+id/fou"
+        android:id="@+id/four"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="12dp"
         android:layout_marginTop="9dp"
         android:text="@string/_4"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/sev" />
+        app:layout_constraintTop_toBottomOf="@+id/seven" />
 
     <Button
-        android:id="@+id/nin"
+        android:id="@+id/nine"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="100dp"
         android:layout_marginTop="47dp"
         android:text="@string/_9"
-        app:layout_constraintStart_toStartOf="@+id/eig"
+        app:layout_constraintStart_toStartOf="@+id/eight"
         app:layout_constraintTop_toBottomOf="@+id/textView" />
 
     <Button
@@ -72,16 +72,16 @@
         android:layout_marginTop="9dp"
         android:text="@string/_2"
         app:layout_constraintStart_toStartOf="@+id/one"
-        app:layout_constraintTop_toBottomOf="@+id/fiv" />
+        app:layout_constraintTop_toBottomOf="@+id/five" />
 
     <Button
-        android:id="@+id/eig"
+        android:id="@+id/eight"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="100dp"
         android:layout_marginTop="47dp"
         android:text="@string/_8"
-        app:layout_constraintStart_toStartOf="@+id/sev"
+        app:layout_constraintStart_toStartOf="@+id/seven"
         app:layout_constraintTop_toBottomOf="@+id/textView" />
 
     <Button
@@ -92,17 +92,17 @@
         android:layout_marginTop="9dp"
         android:text="@string/_1"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/fou" />
+        app:layout_constraintTop_toBottomOf="@+id/four" />
 
     <Button
-        android:id="@+id/fiv"
+        android:id="@+id/five"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="100dp"
         android:layout_marginTop="9dp"
         android:text="@string/_5"
-        app:layout_constraintStart_toStartOf="@+id/fou"
-        app:layout_constraintTop_toBottomOf="@+id/eig" />
+        app:layout_constraintStart_toStartOf="@+id/four"
+        app:layout_constraintTop_toBottomOf="@+id/eight" />
 
     <Button
         android:id="@+id/mul"
@@ -117,7 +117,7 @@
         app:layout_constraintTop_toBottomOf="@+id/div" />
 
     <Button
-        android:id="@+id/sev"
+        android:id="@+id/seven"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="12dp"
@@ -127,7 +127,7 @@
         app:layout_constraintTop_toBottomOf="@+id/textView" />
 
     <Button
-        android:id="@+id/zer"
+        android:id="@+id/zero"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="112dp"
@@ -137,15 +137,15 @@
         app:layout_constraintTop_toBottomOf="@+id/two" />
 
     <Button
-        android:id="@+id/min"
+        android:id="@+id/sub"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="100dp"
         android:layout_marginTop="9dp"
         android:layout_marginEnd="12dp"
-        android:text="@string/min"
+        android:text="@string/sub"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="@+id/thr"
+        app:layout_constraintStart_toStartOf="@+id/three"
         app:layout_constraintTop_toBottomOf="@+id/mul" />
 
     <Button
@@ -155,8 +155,8 @@
         android:layout_marginStart="100dp"
         android:layout_marginTop="9dp"
         android:text="@string/_6"
-        app:layout_constraintStart_toStartOf="@+id/fiv"
-        app:layout_constraintTop_toBottomOf="@+id/nin" />
+        app:layout_constraintStart_toStartOf="@+id/five"
+        app:layout_constraintTop_toBottomOf="@+id/nine" />
 
     <Button
         android:id="@+id/div"
@@ -167,17 +167,27 @@
         android:layout_marginEnd="12dp"
         android:text="@string/div"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="@+id/nin"
+        app:layout_constraintStart_toStartOf="@+id/nine"
         app:layout_constraintTop_toBottomOf="@+id/textView" />
 
     <Button
-        android:id="@+id/equ"
+        android:id="@+id/equal"
         android:layout_width="wrap_content"
         android:layout_height="100dp"
         android:layout_marginStart="100dp"
         android:layout_marginTop="9dp"
         android:text="@string/eq"
-        app:layout_constraintStart_toStartOf="@+id/zer"
-        app:layout_constraintTop_toBottomOf="@+id/thr" />
+        app:layout_constraintStart_toStartOf="@+id/zero"
+        app:layout_constraintTop_toBottomOf="@+id/three" />
+
+    <Button
+        android:id="@+id/cls"
+        android:layout_width="wrap_content"
+        android:layout_height="100dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="9dp"
+        android:text="@string/cls"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/one" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
